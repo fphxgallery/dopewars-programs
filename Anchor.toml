@@ -1,0 +1,18 @@
+[toolchain]
+anchor_version = "1.0.0"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+prize_pool = "4NRrU96oDxZNtLYMDSWB9YMQCDRMP8RiSsm52QZRJXMx"
+stake_pool = "9tPxWpc3LYaDdpmVpW1juVNTTZrwyDNiEbKFsfNDsQHw"
+
+[programs.devnet]
+prize_pool = "4NRrU96oDxZNtLYMDSWB9YMQCDRMP8RiSsm52QZRJXMx"
+stake_pool = "9tPxWpc3LYaDdpmVpW1juVNTTZrwyDNiEbKFsfNDsQHw"
+
+[provider]
+cluster = "devnet"
+wallet = "/root/.config/solana/id.json"
